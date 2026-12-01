@@ -1,6 +1,6 @@
 {
-  "version": "3.1.4",
-  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.4/KKI-Browser-3.1.4-standard-mac-universal.zip",
-  "sha256": "70414ecfec3a6a537621962b9750c382b637bb4a407c524cde21641e24d7d6ff",
+  "version": "3.1.5",
+  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.5/KKI-Browser-3.1.5-standard-mac-universal.zip",
+  "sha256": "d5ec0ac0c53c33276b30138f3b962c7a1efa59cf260da072101d2038d7081e15",
   "notes": "- chore(release): general improvements and fixes"
 }
