@@ -1,6 +1,6 @@
 {
-  "version": "3.1.5",
-  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.5/KKIBrowserSetup.exe",
-  "sha256": "0af2090dd474a8be3fbaae2689197940e8c2178b4b0f7d75fee485b4a9581f22",
+  "version": "3.1.6",
+  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.6/KKIBrowserSetup.exe",
+  "sha256": "6729a89c45998b643d813d18e6b27d8ae8c64d75eb644308726ed5604ca9c1c2",
   "notes": "- chore(release): general improvements and fixes"
 }
