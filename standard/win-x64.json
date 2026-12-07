@@ -1,6 +1,6 @@
 {
-  "version": "3.1.6",
-  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.6/KKIBrowserSetup.exe",
-  "sha256": "6729a89c45998b643d813d18e6b27d8ae8c64d75eb644308726ed5604ca9c1c2",
-  "notes": "- chore(release): general improvements and fixes"
+  "version": "3.1.7",
+  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.7/KKIBrowserSetup.exe",
+  "sha256": "9b61f734b25a99949c1b4047d429840de6ad71868c34910bcce93af55e6d0e7f",
+  "notes": "- fix(guard): the security checks are more accurate and no longer block ordinary pcs and apps by mistake\n- fix(auth): the identity check takes larger photos and says why a photo cannot be used"
 }
