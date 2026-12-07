@@ -1,6 +1,6 @@
 {
-  "version": "3.1.6",
-  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.6/KKI-Browser-3.1.6-standard-mac-universal.zip",
-  "sha256": "240479c3a042a9bed9f7bdaafa925e04c02393c9a5fade660b37c077960bebc1",
-  "notes": "- chore(release): general improvements and fixes"
+  "version": "3.1.7",
+  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.7/KKI-Browser-3.1.7-standard-mac-universal.zip",
+  "sha256": "ce89360a360e577585e38f04eca7b2e6ca5354c115b0cbaac533685f781000a7",
+  "notes": "- fix(guard): the security checks are more accurate and no longer block ordinary pcs and apps by mistake\n- fix(auth): the identity check takes larger photos and says why a photo cannot be used"
 }
