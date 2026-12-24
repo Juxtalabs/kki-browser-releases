@@ -1,6 +1,6 @@
 {
-  "version": "3.1.8",
-  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.8/KKI-Browser-3.1.8-standard-mac-universal.zip",
-  "sha256": "677c53d8cdf443f54d4bc22c1e3d10977b1f76feb3dcf1fc593d52692d3fdd2c",
-  "notes": "- chore(release): general improvements and fixes"
+  "version": "3.1.9",
+  "url": "https://github.com/Juxtalabs/kki-browser-releases/releases/download/v3.1.9/KKI-Browser-3.1.9-standard-mac-universal.zip",
+  "sha256": "c520dbdd33dadf36edae1d4800f01476f18cf8a864cbaed9cf0dcfa8ee488fa6",
+  "notes": "- perf(startup): the browser opens about a second sooner on windows and mac\n- perf(startup): on windows, a slow graphics driver loads once, so an old pc freezes less at start\n- perf(browser): the browser does less work in the background\n- perf(browser): on windows, a pc without a graphics driver scrolls with about half the processor use\n- fix(browser): on windows, the browser starts with cpu drawing after a graphics driver crash\n- fix(browser): a start page that keeps stopping shows what to do and a try again button\n- fix(connection): a short connection drop is tried again before it counts\n- fix(connection): the start page loads by itself when the connection returns\n- fix(auth): automatic sign-in keeps trying for up to 60 seconds when the network or server is not ready\n- fix(auth): a server problem no longer un-enrols a device\n- fix(auth): the start screen stays visible while the browser signs in again after an outage"
 }
